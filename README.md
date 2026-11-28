@@ -1,6 +1,7 @@
 # Hi, I'm Nicolas 👋🏻
 
-🧑🏻‍💻 **Software Engineer for the Web** | 📍 **Bavaria, Germany**
+🧑🏻‍💻 **Software Engineer for the Web**  
+📍 **Bavaria, Germany**
 
 ## Current projects
 - [My blog](https://adnomina.dev/)
